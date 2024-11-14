@@ -41,7 +41,7 @@ def declare_actions(launch_description: LaunchDescription, launch_args: LaunchAr
 
     robot_entity = Node(package="gazebo_ros", executable="spawn_entity.py",
                         arguments=["-topic", "robot_description",
-                                   "-entity", "tiago-pro-head",
+                                   "-entity", "tiago_pro_head",
                                    #    "-x", "0.0", "-y", "0.0", "-z", "0.08",
                                    ],
                         output="screen")
