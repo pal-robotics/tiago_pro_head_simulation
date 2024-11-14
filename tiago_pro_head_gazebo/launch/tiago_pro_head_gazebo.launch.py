@@ -34,7 +34,6 @@ from dataclasses import dataclass
 @dataclass(frozen=True)
 class LaunchArguments(LaunchArgumentsBase):
     camera_model: DeclareLaunchArgument = TiagoProHeadArgs.camera_model
-    moveit: DeclareLaunchArgument = CommonArgs.moveit
     world_name: DeclareLaunchArgument = CommonArgs.world_name
     is_public_sim: DeclareLaunchArgument = CommonArgs.is_public_sim
 
