@@ -2,6 +2,9 @@
 Changelog for package tiago_pro_head_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 1.0.0 (2024-11-18)
 ------------------
 * Remove unnecessary dpendency for pm2_msgs

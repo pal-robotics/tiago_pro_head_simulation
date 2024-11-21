@@ -2,6 +2,11 @@
 Changelog for package tiago_pro_head_simulation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Fix dependency for tiago head simulation instead of tiago pro simulationç
+* Contributors: Aina
+
 1.0.0 (2024-11-18)
 ------------------
 * Add simulation package and gz launch files
