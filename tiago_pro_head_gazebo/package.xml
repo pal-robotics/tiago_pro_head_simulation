@@ -12,7 +12,6 @@
   <exec_depend>pal_gazebo_plugins</exec_depend>
   <exec_depend>pal_gazebo_worlds</exec_depend>
   <exec_depend>tiago_pro_head_bringup</exec_depend>
-  <exec_depend>tiago_pro_head_controller_configuration</exec_depend>
   <exec_depend>tiago_pro_head_description</exec_depend>
   <exec_depend>gazebo_ros2_control</exec_depend>
   <exec_depend>gazebo_ros</exec_depend>
