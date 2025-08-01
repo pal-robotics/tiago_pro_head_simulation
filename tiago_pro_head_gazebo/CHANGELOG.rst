@@ -2,8 +2,8 @@
 Changelog for package tiago_pro_head_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.0.2 (2025-08-01)
+------------------
 * Remove controller_configuration dependency
 * Contributors: Aina
 
