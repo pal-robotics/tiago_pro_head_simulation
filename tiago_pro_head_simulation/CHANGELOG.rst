@@ -2,6 +2,9 @@
 Changelog for package tiago_pro_head_simulation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 1.0.1 (2024-11-21)
 ------------------
 * Fix dependency for tiago head simulation instead of tiago pro simulationç
