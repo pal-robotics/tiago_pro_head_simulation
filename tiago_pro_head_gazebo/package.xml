@@ -7,13 +7,16 @@
   <license>Apache License 2.0</license>
 
   <buildtool_depend>ament_cmake_auto</buildtool_depend>
-  <exec_depend>gazebo_plugins</exec_depend>
+  <exec_depend condition="$ROS_DISTRO == humble">gazebo_plugins</exec_depend>
+  <exec_depend condition="$ROS_DISTRO == humble">gazebo_ros</exec_depend>
+  <exec_depend condition="$ROS_DISTRO == humble">gazebo_ros2_control</exec_depend>
+  <exec_depend>gz_ros2_control</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
 
   <exec_depend>pal_gazebo_worlds</exec_depend>
   <exec_depend>tiago_pro_head_bringup</exec_depend>
   <exec_depend>tiago_pro_head_description</exec_depend>
-  <exec_depend>gazebo_ros2_control</exec_depend>
-  <exec_depend>gazebo_ros</exec_depend>
 
 
   <exec_depend>launch</exec_depend>
