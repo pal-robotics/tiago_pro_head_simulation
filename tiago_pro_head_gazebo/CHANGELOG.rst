@@ -2,6 +2,12 @@
 Changelog for package tiago_pro_head_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* dep not used
+* Bump cmake_minimum_required to 3.10
+* Contributors: Mathias Lüdtke, michelacavuoto
+
 1.0.2 (2025-08-01)
 ------------------
 * Remove controller_configuration dependency
