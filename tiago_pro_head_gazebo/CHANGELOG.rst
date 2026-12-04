@@ -2,8 +2,8 @@
 Changelog for package tiago_pro_head_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.0.4 (2026-12-04)
+------------------
 * humble dep
 * formatting problems for cadmium
 * Contributors: michelacavuoto
