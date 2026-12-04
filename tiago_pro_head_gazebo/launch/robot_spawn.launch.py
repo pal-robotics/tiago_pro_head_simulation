@@ -12,11 +12,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+from dataclasses import dataclass
+
 from launch import LaunchDescription
 
-from launch_ros.actions import Node
-from dataclasses import dataclass
 from launch_pal.arg_utils import LaunchArgumentsBase
+from launch_ros.actions import Node
 
 
 @dataclass(frozen=True)
@@ -39,12 +40,12 @@ def generate_launch_description():
 
 def declare_actions(launch_description: LaunchDescription, launch_args: LaunchArguments):
 
-    robot_entity = Node(package="gazebo_ros", executable="spawn_entity.py",
-                        arguments=["-topic", "robot_description",
-                                   "-entity", "tiago_pro_head",
+    robot_entity = Node(package='gazebo_ros', executable='spawn_entity.py',
+                        arguments=['-topic', 'robot_description',
+                                   '-entity', 'tiago_pro_head',
                                    #    "-x", "0.0", "-y", "0.0", "-z", "0.08",
                                    ],
-                        output="screen")
+                        output='screen')
     launch_description.add_action(robot_entity)
 
     return
